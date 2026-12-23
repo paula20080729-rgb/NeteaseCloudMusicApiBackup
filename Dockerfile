@@ -1,6 +1,6 @@
 FROM node:lts-alpine
 
-RUN apk add --no-cache tini
+RUN apk add --no-cache tini && npm install -g yarn@1.22.22
 
 ENV NODE_ENV production
 USER node
